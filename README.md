@@ -7,7 +7,7 @@ Mac を持たず、Windows PC と iPhone だけで、iPhone アプリの企画�
 
 | アプリ | ひとことで | 状態 |
 |---|---|---|
-| [**TrickScope**](https://github.com/satogy/trickscope) | 置いた iPhone で、滑っている自分を自動で追いかけて撮るカメラ | App Store 公開中 |
+| [**TrickScope**](https://github.com/satogy/trickscope) | 置いた iPhone で、滑っている自分を自動で追いかけて撮るカメラ。指導者がそばにいなくても上達を実感できる練習環境をめざす | App Store 公開中 |
 | [**乗ろうよ**](https://github.com/satogy/noroyo) | 電池を食わず、自分の iPhone の中だけで移動を記録して振り返る | 開発中 |
 | [**おなじ日**](https://github.com/satogy/onaji-hi) | 大切なものごとの「◯年前の今日」を振り返る記録アプリ。豊中市の課題ピッチ（ペットを次の飼い主に託す）から発想し、離れて暮らす家族を負担なくつなぐ形に広げた | TestFlight でテスト中 |
 
